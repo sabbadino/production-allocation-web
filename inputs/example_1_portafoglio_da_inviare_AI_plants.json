@@ -1,0 +1,1026 @@
+[
+  {
+    "plant_name": "37",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "ANDREA",
+      "ATLANTIDE",
+      "CAL1070",
+      "CEZANNE",
+      "CS_CHIARA",
+      "CUSCINO",
+      "EST216",
+      "OTTO",
+      "PRM1120",
+      "PRM1121",
+      "PRM1135",
+      "PRM1135_1",
+      "PRM1144",
+      "PRM1144 USA",
+      "PRM1144_RB",
+      "PRM1164",
+      "PRM1175",
+      "PRM1245",
+      "PRM1245_USA",
+      "PRM1247",
+      "PRM1252",
+      "PRM1258",
+      "PRM852",
+      "PRM852_H",
+      "PRM853_S",
+      "PRM878",
+      "PRM878_INT"
+    ]
+  },
+  {
+    "plant_name": "9I",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "ANNIE",
+      "BANG",
+      "BENJAMIN",
+      "BIG BANG",
+      "CAL1018",
+      "CAL1031",
+      "CAL1060",
+      "CAL1062",
+      "CAL1071",
+      "CAL1072",
+      "CAL1088",
+      "CAL1092",
+      "CAL1093",
+      "CAL1106",
+      "CAL1108",
+      "CAL1114",
+      "CAL1139",
+      "CAL1149",
+      "CAL1149_2",
+      "CAL791",
+      "CAL799",
+      "CAL827",
+      "CAL932",
+      "CAL956",
+      "CAL983",
+      "CS_MAMBO",
+      "CS_OLMO",
+      "CS_TWIST",
+      "CUSCINO",
+      "KALIPSO",
+      "PIER",
+      "PRM1032_2",
+      "PRM1067",
+      "PRM1119",
+      "PRM1119_H",
+      "PRM1121",
+      "PRM1144",
+      "PRM1144 USA",
+      "PRM1164",
+      "PRM1168",
+      "PRM1170",
+      "PRM1175",
+      "PRM1182",
+      "PRM1223",
+      "PRM1223_2",
+      "PRM1229_H",
+      "PRM1236",
+      "PRM1245",
+      "PRM387",
+      "PRM391 F",
+      "PRM713",
+      "PRM830",
+      "PRM878",
+      "VULCANO"
+    ]
+  },
+  {
+    "plant_name": "45",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "ATLANTIDE",
+      "BANG",
+      "CAL1004",
+      "CAL1018",
+      "CAL1072_H",
+      "CAL1116",
+      "CAL1155",
+      "CAL1157",
+      "CAL1184",
+      "CAL1184_2",
+      "CAL1186",
+      "CAL1192",
+      "CAL1195",
+      "CAL1196_2",
+      "CAL1198_2",
+      "CAL1228",
+      "CAL1230_2",
+      "CAL1240",
+      "CAL1241",
+      "CAL1243",
+      "CAL1243_2",
+      "CAL1257",
+      "CAL1257_2",
+      "CAL808",
+      "CAL932",
+      "CUSCINO",
+      "EST216",
+      "MELLOW",
+      "N_ARTIS",
+      "N_BOOGIE",
+      "N_CENTRAL",
+      "N_CLEVELAND",
+      "N_COLUMBUS",
+      "N_CUSCINO",
+      "N_DANCE",
+      "N_DOTTY",
+      "N_FREEDOM",
+      "N_GLENDALE",
+      "N_GROOVE",
+      "N_LUNA",
+      "N_MOON",
+      "N_OAKLAND",
+      "N_OCTAVIA",
+      "N_SEATTLE",
+      "N_SERENA",
+      "N_SERENA 2",
+      "N_SOUL",
+      "N_SOUL_USA",
+      "N_SPRITZ",
+      "N_SYRACUSE",
+      "N_THEMA",
+      "N_WEB",
+      "N_WORLD",
+      "N_YARI",
+      "PRM1161_2",
+      "PRM1200",
+      "PRM1205",
+      "PRM1214",
+      "PRM1220",
+      "PRM1226",
+      "PRM1232_2",
+      "PRM1233",
+      "PRM1239",
+      "PRM1246",
+      "PRM1247",
+      "PRM1248",
+      "PRM1252",
+      "PRM1253",
+      "PRM1254",
+      "PRM1260",
+      "PRM830",
+      "ROBY"
+    ]
+  },
+  {
+    "plant_name": "5T",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "BANG",
+      "BIG BANG",
+      "CAL1004",
+      "CAL1095",
+      "CAL1139",
+      "CAL1157",
+      "CAL1157_INT",
+      "CAL1189",
+      "CAL1195",
+      "CAL1196",
+      "CAL1196_2",
+      "CAL1198",
+      "CAL1198_2",
+      "CAL1230",
+      "CAL1230_2",
+      "CAL1241",
+      "CAL1243",
+      "CAL1243_2",
+      "CUSCINO",
+      "HOTEL",
+      "PRM1209",
+      "PRM1210",
+      "PRM1211",
+      "PRM1211_LU",
+      "PRM1220",
+      "PRM1220_LU",
+      "PRM1229",
+      "PRM1229_2",
+      "PRM1231",
+      "PRM1239",
+      "PRM1242",
+      "PRM1250"
+    ]
+  },
+  {
+    "plant_name": "43",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "BANG",
+      "BENJAMIN",
+      "BIG BANG",
+      "CAL1018",
+      "CAL1060",
+      "CAL1062",
+      "CAL1078",
+      "CAL1088",
+      "CAL1093",
+      "CAL1139",
+      "CAL1184",
+      "CAL1186",
+      "CAL1243",
+      "CAL808_R",
+      "CEZANNE",
+      "CS_MAMBO",
+      "CUSCINO",
+      "EST216",
+      "N_BLUES",
+      "N_CUSCINO",
+      "N_FALABELLA",
+      "N_FIRST",
+      "N_FUNK",
+      "N_GROOVE",
+      "N_LOUISE",
+      "N_MEGAN",
+      "N_MOOD",
+      "N_SERENA",
+      "N_SERENA 2",
+      "PAUL",
+      "PIER",
+      "POUFF CUSCINO",
+      "PRM1032",
+      "PRM1032_2",
+      "PRM1063_R",
+      "PRM1121",
+      "PRM1161",
+      "PRM1161_2",
+      "PRM1164",
+      "PRM1183",
+      "PRM1188",
+      "PRM1200",
+      "PRM1211_LU",
+      "PRM1220",
+      "PRM1223",
+      "PRM1224",
+      "PRM1229_2",
+      "PRM1231",
+      "PRM1232_2",
+      "PRM1239",
+      "PRM1250"
+    ]
+  },
+  {
+    "plant_name": "49",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "BANG DECOR",
+      "CAL1072",
+      "CAL1093",
+      "CAL1149_2",
+      "CAL1160",
+      "CAL1186",
+      "CAL1189",
+      "CAL1194",
+      "CAL1227",
+      "CAL1235",
+      "CAL1241",
+      "CAL1243",
+      "CAL1243_2",
+      "CAL1244",
+      "CAL1257",
+      "CAL1257_2",
+      "CAL983",
+      "CS_CAPRI",
+      "CUSCINO",
+      "FERULA",
+      "MELLOW",
+      "N_CHAMONIX",
+      "N_CLEVELAND",
+      "N_CUSCINO",
+      "N_DAIQUIRI",
+      "N_FREEDOM",
+      "N_OAKLAND",
+      "N_SERENA",
+      "N_SPRITZ",
+      "POUFF",
+      "POUFF CUSCINO",
+      "PRM1032_2",
+      "PRM1063_R",
+      "PRM1121",
+      "PRM1200",
+      "PRM1224",
+      "PRM1239",
+      "PRM1246",
+      "PRM1251",
+      "PRM1252",
+      "PRM1253",
+      "PRM1256",
+      "PRM1259",
+      "PRM1260",
+      "PRM387",
+      "PRM828",
+      "PRM830",
+      "SIR.WILLIAM"
+    ]
+  },
+  {
+    "plant_name": "9T",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "BIG BANG",
+      "CAL1004",
+      "CAL1157",
+      "HOTEL",
+      "PRM1209",
+      "PRM1250"
+    ]
+  },
+  {
+    "plant_name": "38",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "CAL1000",
+      "CAL1014",
+      "CAL1148",
+      "CAL994",
+      "CAL997",
+      "SIR.WILLIAM"
+    ]
+  },
+  {
+    "plant_name": "78",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "CAL1015",
+      "CS_CAPRI",
+      "CS_CHIARA",
+      "CS_GAIA",
+      "CS_LISE",
+      "CS_MAMBO",
+      "CS_OLMO",
+      "CS_ROBERT",
+      "CUSCINO",
+      "DOMI",
+      "DOMI JAPAN",
+      "EST070",
+      "KALIPSO",
+      "NOVE",
+      "PIER",
+      "PRM1032",
+      "PRM1032_2",
+      "PRM1057_USA",
+      "PRM1063_R",
+      "PRM1087",
+      "PRM1087_R",
+      "PRM1097",
+      "PRM1143",
+      "PRM1161",
+      "PRM1161_2",
+      "PRM1164",
+      "PRM1164_EXT",
+      "PRM1168",
+      "PRM1168_INT",
+      "PRM1170",
+      "PRM1173",
+      "PRM1197",
+      "PRM1200",
+      "PRM1203_R",
+      "PRM1253",
+      "PRM1254",
+      "PRM387",
+      "PRM759",
+      "PRM852",
+      "PRM852_H",
+      "PRM878",
+      "PRM878_INT",
+      "TAYLOR_S",
+      "VINCENT"
+    ]
+  },
+  {
+    "plant_name": "5F",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "CAL1018",
+      "CAL1078",
+      "CAL1139",
+      "CAL1149",
+      "CAL1149_2",
+      "CAL1157",
+      "CAL1157_INT",
+      "CAL1212",
+      "CAL1243",
+      "CAL1243_2",
+      "HOTEL",
+      "HOTEL_INT",
+      "OTTO",
+      "PRM1168",
+      "PRM1183",
+      "PRM1201",
+      "PRM1202",
+      "PRM1203",
+      "PRM1203_R",
+      "PRM1209",
+      "PRM1229",
+      "PRM1229_2"
+    ]
+  },
+  {
+    "plant_name": "5I",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "CAL1018",
+      "CAL1031",
+      "CAL1072",
+      "CAL1078",
+      "CAL1088",
+      "CAL1093",
+      "CAL1139",
+      "CAL1149",
+      "CAL1157",
+      "CAL1157_INT",
+      "CAL791",
+      "CAL956",
+      "CAL983",
+      "CUSCINO",
+      "PIER",
+      "PRM1063_R",
+      "PRM1063R_INT",
+      "PRM1087_R",
+      "PRM1121",
+      "PRM1144_RB",
+      "PRM1150",
+      "PRM1161",
+      "PRM1164",
+      "PRM1168",
+      "PRM1168_INT",
+      "PRM1176",
+      "PRM1177",
+      "PRM1178",
+      "PRM1216",
+      "PRM1226",
+      "PRM1226_2",
+      "PRM1229",
+      "PRM1239"
+    ]
+  },
+  {
+    "plant_name": "9F",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "CAL1018",
+      "CAL1078",
+      "CAL1139",
+      "CAL1149",
+      "CAL1149_2",
+      "CAL1157",
+      "CAL1243",
+      "CS_ORLANDO",
+      "CUSCINO",
+      "HOTEL",
+      "NOVE",
+      "PRM1127",
+      "PRM1168",
+      "PRM1182",
+      "PRM1183",
+      "PRM1183_H",
+      "PRM1201",
+      "PRM1202",
+      "PRM1203",
+      "PRM1203_R",
+      "PRM1209",
+      "PRM878",
+      "VULCANO"
+    ]
+  },
+  {
+    "plant_name": "99",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "CAL1062",
+      "CAL1088",
+      "CAL1093",
+      "CS_MAMBO",
+      "DOMI",
+      "KALIPSO",
+      "N_DOWNTOWN",
+      "PIER",
+      "PRM1032_2",
+      "PRM1121",
+      "PRM1161",
+      "PRM1164",
+      "PRM1175",
+      "PRM1245"
+    ]
+  },
+  {
+    "plant_name": "9H",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "CAL1088",
+      "CAL1093"
+    ]
+  },
+  {
+    "plant_name": "5M",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "CAL1167",
+      "CAL1184",
+      "CAL1184_2",
+      "CAL1186",
+      "CAL1189",
+      "CAL1193",
+      "CAL1212",
+      "CAL1212_R",
+      "CAL1240",
+      "CAL1257",
+      "CAL1257_2",
+      "OTTO",
+      "PRM1183",
+      "PRM1200",
+      "PRM1205",
+      "PRM1216",
+      "PRM1220",
+      "PRM1220_LU",
+      "PRM1223_2",
+      "PRM1229",
+      "PRM1229_2",
+      "PRM1239"
+    ]
+  },
+  {
+    "plant_name": "55",
+    "plant_quantity_capacity": 300,
+    "allowedModels": [
+      "CAL1184",
+      "CAL1184_2",
+      "N_COUNTRY",
+      "N_DAIQUIRI",
+      "PRM1121",
+      "PRM1161",
+      "PRM1161_2",
+      "PRM1205",
+      "PRM1231"
+    ]
+  },
+  {
+    "plant_name": "9M",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "CAL1212",
+      "CAL1212_R"
+    ]
+  },
+  {
+    "plant_name": "48",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "CAL1217",
+      "CAL1218",
+      "CAL1257",
+      "CAL1257_2",
+      "MELLOW",
+      "N_OAKLAND",
+      "N_SERENA",
+      "N_TUCSON",
+      "PRM1259",
+      "PRM1260"
+    ]
+  },
+  {
+    "plant_name": "3T",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "CAL1241"
+    ]
+  },
+  {
+    "plant_name": "82",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "CAL387",
+      "CAL808",
+      "CAL808_R",
+      "CS_CHIARA",
+      "CS_GAIA",
+      "CS_LISE",
+      "CS_MAMBO",
+      "CUSCINO",
+      "DECIMO",
+      "DECIMO_USA",
+      "DOMI",
+      "DUNE",
+      "EST070",
+      "EST216",
+      "EST269",
+      "FRANCIS",
+      "HOTEL",
+      "HOTEL_INT",
+      "PAUL",
+      "PIER",
+      "PRM1104",
+      "PRM1175",
+      "PRM1188",
+      "PRM1223",
+      "PRM1223_2",
+      "PRM1232",
+      "PRM1232_2",
+      "PRM387",
+      "PRM834",
+      "PRM878",
+      "ROBY",
+      "VULCANO"
+    ]
+  },
+  {
+    "plant_name": "3V",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "CALC_P1245USA",
+      "N_ALCOVA_S"
+    ]
+  },
+  {
+    "plant_name": "89",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "DECIMO_USA",
+      "NICN_PHOENIX",
+      "NICN_SEATTLE"
+    ]
+  },
+  {
+    "plant_name": "85",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "EST070",
+      "EST070 DISASS.",
+      "MARIO",
+      "NICN_SEATTLE",
+      "PRIMO"
+    ]
+  },
+  {
+    "plant_name": "79",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "MESA",
+      "N_BISMARK",
+      "N_BUFFALO",
+      "N_CENTRAL",
+      "N_CHARLESTON",
+      "N_CINCINNATI",
+      "N_CLEVELAND",
+      "N_COLUMBUS",
+      "N_CUBIC",
+      "N_DOMUS",
+      "N_FALABELLA",
+      "N_FIRST",
+      "N_GLENDALE",
+      "N_GRACE",
+      "N_INDIANA",
+      "N_MERCURIO",
+      "N_MONTANA",
+      "N_ORLANDO",
+      "N_OSTUNI",
+      "N_PHOENIX",
+      "N_RIGOLETTO",
+      "N_SEATTLE",
+      "N_SEATTLE2023",
+      "N_SUCCESS",
+      "N_TARA",
+      "N_TESLA",
+      "N_TESLA1_T",
+      "N_TESLA1_T_INT",
+      "N_TULSA",
+      "N_UTAH",
+      "N_VANITY_INT",
+      "N_WASHINGTON",
+      "N_WORLD",
+      "N_YARI",
+      "N_ZUMA"
+    ]
+  },
+  {
+    "plant_name": "86",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "N_ADRIA08",
+      "N_ALAN",
+      "N_ALCOVA_S",
+      "N_ATLANTA",
+      "N_CINCINNATI",
+      "N_ECO",
+      "N_HOUSTON",
+      "N_NEW YORK",
+      "N_NEW YORK2023",
+      "N_ORLANDO",
+      "N_PROVIDENCE",
+      "N_SEATTLE",
+      "N_SEATTLE2023",
+      "N_SYRACUSE",
+      "N_TULSA",
+      "N_TULSA_2024"
+    ]
+  },
+  {
+    "plant_name": "80",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "N_ARIANNA",
+      "N_BAMBOO",
+      "N_BOOGIE",
+      "N_BOULEVARD",
+      "N_CHAMONIX",
+      "N_CHICAGO",
+      "N_CINCINNATI",
+      "N_CLIO",
+      "N_COLUMBUS",
+      "N_DANCE",
+      "N_DARWIN",
+      "N_DENVER",
+      "N_DETROIT",
+      "N_ETTORE",
+      "N_GROOVE",
+      "N_HABITAT",
+      "N_JERSEY",
+      "N_KETTY",
+      "N_LOFT",
+      "N_LOUISE",
+      "N_LUNA",
+      "N_LUNA 2",
+      "N_MAINE",
+      "N_MEGAN",
+      "N_MONNALISA",
+      "N_MONNALISA_2",
+      "N_OAKLAND",
+      "N_OREGON",
+      "N_PETER",
+      "N_PHOENIX",
+      "N_QUEEN",
+      "N_SERENA",
+      "N_SERENA 2",
+      "N_SPRITZ",
+      "N_SQUARE",
+      "N_THEMA",
+      "N_THEMA_USA",
+      "N_TULSA",
+      "N_TULSA_2024",
+      "N_VITO",
+      "N_WASHINGTON"
+    ]
+  },
+  {
+    "plant_name": "5B",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "N_BLUES",
+      "N_DOTTY",
+      "N_SUN",
+      "N_SUN_USA"
+    ]
+  },
+  {
+    "plant_name": "9P",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "N_BUBBLE",
+      "N_FLOWER",
+      "N_HOLLYWOOD",
+      "N_MOOD",
+      "N_MOOD2"
+    ]
+  },
+  {
+    "plant_name": "5A",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "N_BUBBLE",
+      "N_CARLIS",
+      "N_COUNTRY",
+      "N_CUSCINO",
+      "N_ERIS",
+      "N_FUNK",
+      "N_GRUNGE",
+      "N_MARLENE",
+      "N_MOOD",
+      "N_MOON",
+      "N_NEST",
+      "N_OCTAVIA",
+      "N_PISCO",
+      "N_SOUL",
+      "N_SOUL_USA",
+      "N_SUN",
+      "N_SUN_USA"
+    ]
+  },
+  {
+    "plant_name": "5U",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "N_CARLIS",
+      "N_CORSICA",
+      "N_DELICE",
+      "N_DOTTY",
+      "N_DOWNTOWN_USA",
+      "N_GIULIA",
+      "N_INFINITY",
+      "N_PISCO"
+    ]
+  },
+  {
+    "plant_name": "9U",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "N_CORSICA",
+      "N_DOTTY",
+      "N_DOWNTOWN"
+    ]
+  },
+  {
+    "plant_name": "9L",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "N_CRISTINE",
+      "N_FREEDOM"
+    ]
+  },
+  {
+    "plant_name": "5L",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "N_DAIQUIRI",
+      "N_FOLK",
+      "N_FREEDOM",
+      "N_WEB"
+    ]
+  },
+  {
+    "plant_name": "9B",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "N_DOTTY"
+    ]
+  },
+  {
+    "plant_name": "8S",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "N_GROOVE"
+    ]
+  },
+  {
+    "plant_name": "7S",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "N_JUPITER 2021",
+      "N_STILETTO_INT"
+    ]
+  },
+  {
+    "plant_name": "6N",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "N_MONNALISA",
+      "N_MONNALISA_2"
+    ]
+  },
+  {
+    "plant_name": "9G",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "N_MOOD"
+    ]
+  },
+  {
+    "plant_name": "5P",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "N_MOOD2"
+    ]
+  },
+  {
+    "plant_name": "9A",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "N_SOUL"
+    ]
+  },
+  {
+    "plant_name": "3C",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "N_WINDSOR"
+    ]
+  },
+  {
+    "plant_name": "6S",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "PRM1063",
+      "PRM1063_INT",
+      "PRM1161",
+      "PRM1161_2",
+      "PRM1216",
+      "PRM828",
+      "PRM830"
+    ]
+  },
+  {
+    "plant_name": "6I",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "PRM1063",
+      "PRM1063_INT",
+      "PRM1216",
+      "PRM1255",
+      "PRM830"
+    ]
+  },
+  {
+    "plant_name": "6M",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "PRM1161",
+      "PRM1161_2",
+      "PRM1216"
+    ]
+  },
+  {
+    "plant_name": "6X",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "PRM1161",
+      "PRM1161_2",
+      "PRM1216"
+    ]
+  },
+  {
+    "plant_name": "6T",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "PRM1161",
+      "PRM1161_2"
+    ]
+  },
+  {
+    "plant_name": "7I",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "PRM1164",
+      "PRM1200",
+      "PRM1203_R"
+    ]
+  },
+  {
+    "plant_name": "29",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "PRM1168",
+      "PRM1168_INT"
+    ]
+  },
+  {
+    "plant_name": "8F",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "PRM1182",
+      "VULCANO"
+    ]
+  },
+  {
+    "plant_name": "9R",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "PRM1204",
+      "PRM1214"
+    ]
+  },
+  {
+    "plant_name": "5S",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "PRM1216"
+    ]
+  },
+  {
+    "plant_name": "5X",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "PRM1220",
+      "PRM1220_LU"
+    ]
+  },
+  {
+    "plant_name": "9X",
+    "plant_quantity_capacity": 50,
+    "allowedModels": [
+      "PRM1220",
+      "PRM1220_LU"
+    ]
+  },
+  {
+    "plant_name": "1H",
+    "plant_quantity_capacity": 100,
+    "allowedModels": [
+      "PRM1258_S"
+    ]
+  }
+]

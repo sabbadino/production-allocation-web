@@ -1,0 +1,190 @@
+{
+  "items": {
+    "_red_s0#0": {
+      "status": "allocated",
+      "plant": "East",
+      "model_name": "red"
+    },
+    "_red_s1#1": {
+      "status": "allocated",
+      "plant": "East",
+      "model_name": "red"
+    },
+    "_red_s2#2": {
+      "status": "allocated",
+      "plant": "North",
+      "model_name": "red"
+    },
+    "_red_s3#3": {
+      "status": "allocated",
+      "plant": "North",
+      "model_name": "red"
+    },
+    "_blue_s4#4": {
+      "status": "allocated",
+      "plant": "West",
+      "model_name": "blue"
+    },
+    "_blue_s5#5": {
+      "status": "allocated",
+      "plant": "West",
+      "model_name": "blue"
+    },
+    "_blue_s6#6": {
+      "status": "allocated",
+      "plant": "West",
+      "model_name": "blue"
+    },
+    "_green_s7#7": {
+      "status": "allocated",
+      "plant": "East",
+      "model_name": "green"
+    },
+    "_green_s8#8": {
+      "status": "unallocated",
+      "plant": null,
+      "model_name": "green"
+    },
+    "_yellow_s9#9": {
+      "status": "unsupported model_name",
+      "plant": null,
+      "model_name": "yellow"
+    },
+    "_red_s10#10": {
+      "status": "allocated",
+      "plant": "East",
+      "model_name": "red"
+    }
+  },
+  "plants_to_items": {
+    "East": [
+      "_red_s0#0",
+      "_red_s1#1",
+      "_green_s7#7",
+      "_red_s10#10"
+    ],
+    "North": [
+      "_red_s2#2",
+      "_red_s3#3"
+    ],
+    "West": [
+      "_blue_s4#4",
+      "_blue_s5#5",
+      "_blue_s6#6"
+    ]
+  },
+  "plants_to_model_names": {
+    "North": [
+      "red"
+    ],
+    "East": [
+      "green",
+      "red"
+    ],
+    "West": [
+      "blue"
+    ]
+  },
+  "model_name_to_plants": {
+    "red": [
+      "North",
+      "East"
+    ],
+    "blue": [
+      "West"
+    ],
+    "green": [
+      "East"
+    ]
+  },
+  "items_placed": 9,
+  "total_quantity_placed": 22,
+  "used_plants": [
+    "North",
+    "East",
+    "West"
+  ],
+  "plants_used": 3,
+  "extra_plants": 1,
+  "model_name_plants_used": {
+    "red": 2,
+    "blue": 1,
+    "green": 1
+  },
+  "placed_per_model_name": {
+    "red": 5,
+    "blue": 3,
+    "green": 1
+  },
+  "unsupported_items": [
+    "_yellow_s9#9"
+  ],
+  "unsupported_items_by_model_name": {
+    "yellow": [
+      "_yellow_s9#9"
+    ]
+  },
+  "unallocated_items": [
+    "_green_s8#8"
+  ],
+  "plant_markdown_tables_by_plant": {
+    "North": "### Plant North \u2014 allocated items: 2 | allocated quantity: 6 | plant max quantity capacity: 9 | unused capacity: 3\n\n| Item | Model name | Quantity |\n|---|---|---|\n| _red_s2#2 | red | 2 |\n| _red_s3#3 | red | 4 |\n",
+    "East": "### Plant East \u2014 allocated items: 4 | allocated quantity: 6 | plant max quantity capacity: 6 | unused capacity: 0\n\n| Item | Model name | Quantity |\n|---|---|---|\n| _red_s0#0 | red | 3 |\n| _red_s1#1 | red | 2 |\n| _green_s7#7 | green | 1 |\n| _red_s10#10 | red | 0 |\n",
+    "West": "### Plant West \u2014 allocated items: 3 | allocated quantity: 10 | plant max quantity capacity: 10 | unused capacity: 0\n\n| Item | Model name | Quantity |\n|---|---|---|\n| _blue_s4#4 | blue | 5 |\n| _blue_s5#5 | blue | 3 |\n| _blue_s6#6 | blue | 2 |\n"
+  },
+  "plant_markdown_tables": "### Plant North \u2014 allocated items: 2 | allocated quantity: 6 | plant max quantity capacity: 9 | unused capacity: 3\n\n| Item | Model name | Quantity |\n|---|---|---|\n| _red_s2#2 | red | 2 |\n| _red_s3#3 | red | 4 |\n\n### Plant East \u2014 allocated items: 4 | allocated quantity: 6 | plant max quantity capacity: 6 | unused capacity: 0\n\n| Item | Model name | Quantity |\n|---|---|---|\n| _red_s0#0 | red | 3 |\n| _red_s1#1 | red | 2 |\n| _green_s7#7 | green | 1 |\n| _red_s10#10 | red | 0 |\n\n### Plant West \u2014 allocated items: 3 | allocated quantity: 10 | plant max quantity capacity: 10 | unused capacity: 0\n\n| Item | Model name | Quantity |\n|---|---|---|\n| _blue_s4#4 | blue | 5 |\n| _blue_s5#5 | blue | 3 |\n| _blue_s6#6 | blue | 2 |\n",
+  "unallocated_markdown_table": "### Unallocated items\n\n| Item | Model name | Quantity |\n|---|---|---|\n| _green_s8#8 | green | 6 |\n",
+  "unsupported_model_name_markdown_table": "### Unsupported model_name items\n\n| Item | Model name |\n|---|---|\n| _yellow_s9#9 | yellow |\n",
+  "markdown_all_tables": "### Plant North \u2014 allocated items: 2 | allocated quantity: 6 | plant max quantity capacity: 9 | unused capacity: 3\n\n| Item | Model name | Quantity |\n|---|---|---|\n| _red_s2#2 | red | 2 |\n| _red_s3#3 | red | 4 |\n\n### Plant East \u2014 allocated items: 4 | allocated quantity: 6 | plant max quantity capacity: 6 | unused capacity: 0\n\n| Item | Model name | Quantity |\n|---|---|---|\n| _red_s0#0 | red | 3 |\n| _red_s1#1 | red | 2 |\n| _green_s7#7 | green | 1 |\n| _red_s10#10 | red | 0 |\n\n### Plant West \u2014 allocated items: 3 | allocated quantity: 10 | plant max quantity capacity: 10 | unused capacity: 0\n\n| Item | Model name | Quantity |\n|---|---|---|\n| _blue_s4#4 | blue | 5 |\n| _blue_s5#5 | blue | 3 |\n| _blue_s6#6 | blue | 2 |\n\n### Unallocated items\n\n| Item | Model name | Quantity |\n|---|---|---|\n| _green_s8#8 | green | 6 |\n\n### Unsupported model_name items\n\n| Item | Model name |\n|---|---|\n| _yellow_s9#9 | yellow |\n",
+  "objective_breakdown": {
+    "additive_specs_info": {
+      "fill": {
+        "ub": 9.5,
+        "weight": 5.0,
+        "coef": 5263,
+        "sense": "maximize",
+        "used": true
+      },
+      "due_date_boost": {
+        "ub": 531.0,
+        "weight": 0.8,
+        "coef": 15,
+        "sense": "maximize",
+        "used": true
+      },
+      "quantity": {
+        "ub": 25.0,
+        "weight": 0.2,
+        "coef": 80,
+        "sense": "maximize",
+        "used": true
+      }
+    },
+    "achieved_additive_raw": {
+      "fill": 9,
+      "due_date_boost": 476,
+      "quantity": 22
+    },
+    "structural_normalizers": {
+      "extra_plants_max": 3,
+      "extra_orders_max": 1,
+      "plants_used_max": 3,
+      "total_capacity": 25
+    },
+    "soft_min_qty": {
+      "threshold": 6,
+      "weight": 0.1,
+      "allowed_pairs": 6,
+      "denom_soft": 36,
+      "coef": 28,
+      "total_shortfall": 6
+    },
+    "coefficients": {
+      "K": 10000,
+      "c_group": 4000,
+      "c_plants": 3333,
+      "c_order": 0
+    },
+    "status": "OPTIMAL"
+  }
+}

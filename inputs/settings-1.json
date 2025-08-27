@@ -1,0 +1,13 @@
+{
+	"time_limit_s": 30,
+	"fill_weight": 0,
+	"due_date_boost_weight": 5,
+	"quantity_weight": 10,
+	"w_model_name_group": 5,
+	"w_model_order_id_group": 5,
+	"w_minimize_plants": 0,
+	"w_soft_min_qty_of_items_same_model_name_in_a_plant": 10,
+	"soft_min_qty_of_items_same_model_name_in_a_plant": 20,
+	"min_allowed_qty_of_items_same_model_name_in_a_plant": 0,
+	"random_seed": 123
+}

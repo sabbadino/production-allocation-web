@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Production Allocation — Plant Histograms</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" integrity="sha384-JUh163oCRItcbPme8pYnROHQMC6fNKTBWtRG3I3I0erJkzNgL7uxKlNwcrcFKeqF" crossorigin="anonymous"></script>
+  <style>
+    :root {
+      color-scheme: light dark;
+    }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      margin: 1.2rem;
+      line-height: 1.4;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem 1rem;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      align-items: center;
+    }
+    .hidden-input { display: none; }
+    .btn {
+      padding: .5rem .8rem;
+      border: 1px solid #8885;
+      border-radius: .5rem;
+      background: #f6f6f6;
+      cursor: pointer;
+    }
+    .btn:hover { filter: brightness(0.97); }
+    #status { font-size: .95rem; opacity: .85; }
+    #charts-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .card {
+      border: 1px solid #8883;
+      border-radius: .6rem;
+      padding: .75rem;
+      background: #fff;
+    }
+    .card h3 {
+      margin: .2rem 0 .6rem 0;
+      font-size: 1rem;
+    }
+    canvas { width: 100% !important; height: 280px !important; }
+    .footnote { margin-top: 1rem; font-size: .9rem; opacity: .85; }
+    .error { color: #b00020; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1 style="margin: 0; font-size: 1.25rem;">Plant quantity histograms by model_name</h1>
+      <div id="status">Load a JSON output file (e.g., outputs/*.json) to render charts.</div>
+    </div>
+    <div class="controls">
+      <input id="file-input" class="hidden-input" type="file" accept="application/json,.json" />
+      <button id="open-btn" class="btn" type="button">Choose JSON file…</button>
+      <button id="render-sample-btn" class="btn" type="button" title="Validate structure only; no hardcoded data will be used" style="display:none">Render sample</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="charts-container"></div>
+    <div class="footnote">
+      Notes:
+      <ul>
+        <li>One bar chart per plant (including Unallocated for items with plant = null).</li>
+        <li>Bars show the sum of quantity grouped by model_name.</li>
+        <li>Data is loaded from the selected JSON file; nothing is hardcoded.</li>
+      </ul>
+    </div>
+  </main>
+
+  <script>
+    // Persistent reference to charts so we can cleanly destroy on re-render
+    const liveCharts = [];
+
+    const el = (id) => document.getElementById(id);
+    const statusEl = el('status');
+    const fileInput = el('file-input');
+    const openBtn = el('open-btn');
+    const chartsContainer = el('charts-container');
+
+    openBtn.addEventListener('click', () => fileInput.click());
+    fileInput.addEventListener('change', async (evt) => {
+      const file = evt.target.files && evt.target.files[0];
+      if (!file) return;
+      try {
+        const text = await file.text();
+        const data = JSON.parse(text);
+        renderFromData(data, file.name);
+      } catch (err) {
+        console.error(err);
+        setStatus(`Failed to load JSON: ${err?.message || err}`, true);
+      }
+    });
+
+    function setStatus(msg, isError = false) {
+      statusEl.textContent = msg;
+      statusEl.className = isError ? 'error' : '';
+    }
+
+    function destroyExistingCharts() {
+      while (liveCharts.length) {
+        const ch = liveCharts.pop();
+        try { ch.destroy(); } catch { /* ignore */ }
+      }
+      chartsContainer.innerHTML = '';
+    }
+
+    function colorForKey(key, alpha = 0.9) {
+      // Stable HSL color based on string hash
+      let hash = 0;
+      for (let i = 0; i < key.length; i++) {
+        hash = ((hash << 5) - hash) + key.charCodeAt(i);
+        hash |= 0; // 32-bit
+      }
+      const hue = Math.abs(hash) % 360;
+      return `hsla(${hue}, 65%, 55%, ${alpha})`;
+    }
+
+    function groupQuantitiesByPlantAndModel(items) {
+      // Returns: { [plantName]: { [model_name]: sumQty } }
+      const byPlant = {};
+      for (const it of items) {
+        if (!it) continue;
+        const model = it.model_name ?? it.modelName ?? it.model ?? 'UNKNOWN';
+        if (model == null) continue; // skip if not present
+        let qty = Number(it.quantity ?? 0);
+        if (!Number.isFinite(qty) || qty < 0) qty = 0;
+
+        const rawPlant = (it.plant ?? null);
+        let plant;
+        if (rawPlant == null) {
+          const statusStr = String(it.status ?? '').toLowerCase();
+          if (statusStr === 'unallocated') {
+            plant = 'unallocated';
+          } else if (statusStr === 'unsupported model_name') {
+            // Map underscore in status to space in plant name per requirement
+            plant = 'unsupported model name';
+          } else {
+            plant = 'unknown';
+          }
+        } else {
+          plant = String(rawPlant);
+        }
+
+        if (!byPlant[plant]) byPlant[plant] = {};
+        byPlant[plant][model] = (byPlant[plant][model] ?? 0) + qty;
+      }
+      return byPlant;
+    }
+
+    function collectAllModels(byPlant) {
+      const set = new Set();
+      for (const plant of Object.keys(byPlant)) {
+        for (const model of Object.keys(byPlant[plant])) set.add(model);
+      }
+      return Array.from(set).sort();
+    }
+
+    function makeCard(title) {
+      const card = document.createElement('div');
+      card.className = 'card';
+      const h = document.createElement('h3');
+      h.textContent = title;
+      const canvas = document.createElement('canvas');
+      card.appendChild(h);
+      card.appendChild(canvas);
+      chartsContainer.appendChild(card);
+      return canvas;
+    }
+
+    function renderCharts(byPlant) {
+      // Create a chart per plant, consistent model color mapping across charts
+      const allModels = collectAllModels(byPlant);
+      const colorMap = new Map(allModels.map(m => [m, colorForKey(m)]));
+
+      const isNullPlantName = (name) => {
+        const s = String(name).toLowerCase();
+        return s === 'unallocated' || s === 'unsupported model name' || s === 'unknown';
+      };
+
+      const plants = Object.keys(byPlant).sort((a, b) => {
+        const aNull = isNullPlantName(a);
+        const bNull = isNullPlantName(b);
+        if (aNull && !bNull) return 1;   // a goes after b
+        if (!aNull && bNull) return -1;  // b goes after a
+        return a.localeCompare(b);
+      });
+
+      for (const plant of plants) {
+        const canvas = makeCard(`Plant ${plant}`);
+        const modelSums = byPlant[plant];
+        const labels = Object.keys(modelSums).sort();
+        const data = labels.map(m => modelSums[m]);
+        const bg = labels.map(m => colorMap.get(m) || colorForKey(m));
+        const border = labels.map(m => colorMap.get(m)?.replace('0.9', '1') || colorForKey(m, 1));
+
+        const chart = new Chart(canvas.getContext('2d'), {
+          type: 'bar',
+          data: {
+            labels,
+            datasets: [{
+              label: 'Quantity',
+              data,
+              backgroundColor: bg,
+              borderColor: border,
+              borderWidth: 1,
+            }],
+          },
+          options: {
+            responsive: true,
+            plugins: {
+              title: { display: false },
+              legend: { display: false },
+              tooltip: {
+                callbacks: {
+                  label: (ctx) => `${ctx.dataset.label}: ${ctx.parsed.y}`,
+                }
+              }
+            },
+            scales: {
+              x: {
+                title: { display: true, text: 'model_name' },
+                ticks: { autoSkip: false, maxRotation: 0, minRotation: 0 },
+              },
+              y: {
+                title: { display: true, text: 'Sum of quantity' },
+                beginAtZero: true,
+                precision: 0,
+              }
+            }
+          }
+        });
+        liveCharts.push(chart);
+      }
+    }
+
+    function assertValidSchema(obj) {
+      if (!obj || typeof obj !== 'object') throw new Error('Root must be an object');
+      if (!Array.isArray(obj.items)) throw new Error('Expected an "items" array at root');
+      return true;
+    }
+
+    function renderFromData(root, sourceName = 'data') {
+      try {
+        assertValidSchema(root);
+      } catch (e) {
+        setStatus(`Invalid schema in ${sourceName}: ${e.message}`, true);
+        return;
+      }
+      const items = root.items;
+      destroyExistingCharts();
+      const byPlant = groupQuantitiesByPlantAndModel(items);
+      const plantCount = Object.keys(byPlant).length;
+      if (plantCount === 0) {
+        setStatus(`No items to display for ${sourceName}`);
+        return;
+      }
+      renderCharts(byPlant);
+      const totalQty = items.reduce((s, it) => s + (Number(it?.quantity) || 0), 0);
+      setStatus(`Rendered ${plantCount} chart(s) from ${sourceName} — ${items.length} items, total quantity ${totalQty} Solver Status: ${root.status}.`);
+    }
+
+    // Optional: support drag & drop
+    document.addEventListener('dragover', (e) => { e.preventDefault(); });
+    document.addEventListener('drop', async (e) => {
+      e.preventDefault();
+      const file = e.dataTransfer?.files?.[0];
+      if (!file) return;
+      try {
+        const text = await file.text();
+        renderFromData(JSON.parse(text), file.name);
+      } catch (err) {
+        console.error(err);
+        setStatus(`Failed to load dropped JSON: ${err?.message || err}`, true);
+      }
+    });
+  </script>
+</body>
+</html>
